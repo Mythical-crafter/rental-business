@@ -144,8 +144,31 @@ Drop photos in `Product Images and names/` with clear names, e.g.
 `Bennet Read XRT1800 High-Pressure Washer.jpg`  
 Then tell Cursor the filename when you add a product and we’ll wire it into the page.
 
+## Local SEO pages (Cullinan & Rayton)
+
+ChatGPT’s idea is right: each **product × town** gets its own page so Google can match searches like “pressure washer rental Rayton”.
+
+**Live now:**
+
+- `pressure-washer-rental-cullinan.html`
+- `pressure-washer-rental-rayton.html`
+- `areas.html` (hub)
+- `sitemap.xml` + `robots.txt`
+
+**When you add a new product** (e.g. carpet cleaner):
+
+1. Put the photo in `Product Images and names/` with a clear name.
+2. Ask Cursor to add pages like:
+   - `carpet-cleaner-rental-cullinan.html`
+   - `carpet-cleaner-rental-rayton.html`
+3. We’ll update `areas.html`, `sitemap.xml`, and home links.
+
+Only create pages for kit you actually rent — empty “projector” pages won’t help Google.
+
+After Cloudflare deploy, update the `https://rental-business.pages.dev` URLs in `sitemap.xml`, `robots.txt`, and canonical tags if your real domain differs. Then submit the sitemap in [Google Search Console](https://search.google.com/search-console).
+
 ## Facebook → website flow
 
-1. Post the pressure washer on Facebook with a short price and your Pages URL.
+1. Post the pressure washer on Facebook with a short price and your Pages URL (or the Cullinan/Rayton page).
 2. Visitor lands on Kitlane → checks pricing → WhatsApp or email.
 3. You confirm dates manually and arrange collection/delivery.

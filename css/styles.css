@@ -383,6 +383,10 @@ p {
   font-size: 0.98rem;
 }
 
+.strip .step p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
 .page-hero {
   background:
     linear-gradient(135deg, #1b242c 0%, #2f3b46 55%, #1a3a36 100%);
@@ -412,6 +416,65 @@ p {
 
 .page-hero h1 {
   font-size: clamp(2.2rem, 5vw, 3.4rem);
+}
+
+.local-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.local-link {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1.15rem 1.25rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.2s var(--ease);
+}
+
+.local-link:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  color: var(--ink);
+}
+
+.local-link strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+
+.local-link span {
+  color: var(--slate);
+  font-size: 0.95rem;
+}
+
+.seo-copy {
+  display: grid;
+  gap: 1rem;
+  max-width: 62ch;
+  color: var(--slate);
+}
+
+.seo-copy h2 {
+  color: var(--ink);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.related-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.1rem;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+.related-links a {
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 0.1rem;
 }
 
 .page-hero p {
@@ -612,7 +675,8 @@ textarea {
   .feature,
   .strip .section,
   .steps,
-  .form-grid.two {
+  .form-grid.two,
+  .local-grid {
     grid-template-columns: 1fr;
   }
 
