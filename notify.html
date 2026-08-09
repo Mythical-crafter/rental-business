@@ -22,6 +22,7 @@
         <a class="brand" href="index.html">Kitlane</a>
         <nav class="nav" aria-label="Primary">
           <a href="equipment.html">Equipment</a>
+          <a href="areas.html">Areas</a>
           <a href="refer.html">Refer a Friend</a>
           <a href="recommend.html">Suggest an Item</a>
           <a href="notify.html" aria-current="page">Get Notified</a>
@@ -33,45 +34,48 @@
       </div>
     </div>
 
-    <form class="form-card" data-kitlane-form>
+    <form class="form-card" data-kitlane-form data-notify-form>
       <input type="hidden" name="form_type" value="notify" />
       <input type="hidden" name="_subject" value="Kitlane notify-me signup" />
       <div class="form-grid">
         <label>
-          Name
+          Name*
           <input name="name" required autocomplete="name" />
         </label>
         <label>
-          WhatsApp / email
-          <input
-            name="contact"
-            required
-            placeholder="072… or you@email.com"
-            autocomplete="email"
-          />
-        </label>
-        <label>
-          Prefer
-          <select name="channel">
+          Prefer*
+          <select name="channel" id="notify-channel" required>
             <option value="whatsapp">WhatsApp</option>
             <option value="email">Email</option>
             <option value="both">Both</option>
           </select>
         </label>
         <label>
-          Interested in
+          <span class="label-line">Email<span id="notify-email-req"></span></span>
+          <input type="email" name="email" id="notify-email" autocomplete="email" placeholder="you@email.com" />
+        </label>
+        <label>
+          <span class="label-line">Phone / WhatsApp<span id="notify-phone-req"></span></span>
+          <input type="tel" name="phone" id="notify-phone" autocomplete="tel" placeholder="072…" />
+        </label>
+        <label>
+          Interested in*
           <input
             name="interest"
-            placeholder="Pressure washing, drills, party gear — optional"
+            required
+            placeholder="Pressure washing, drills, party gear…"
           />
         </label>
         <div class="form-actions">
           <button class="btn btn--primary" type="submit">Notify Me</button>
+          <button class="btn btn--whatsapp" type="button" data-notify-whatsapp>
+            WhatsApp instead
+          </button>
         </div>
         <div class="form-status" role="status" aria-live="polite"></div>
         <p class="form-note">
-          This opens your email app with the signup details. Copy contacts into a Google Sheet if
-          you want a notify list — see the README.
+          Choose WhatsApp or Email to fill only that contact. Choose Both and we’ll need email and
+          phone. Submit opens your email app, or use WhatsApp with the same details prefilled.
         </p>
       </div>
     </form>
@@ -84,6 +88,7 @@
         <div class="footer-links">
           <a href="recommend.html">Suggest an Item</a>
           <a href="equipment.html">Equipment</a>
+          <a href="terms.html">Terms</a>
         </div>
       </div>
     </footer>

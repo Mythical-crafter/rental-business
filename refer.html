@@ -22,6 +22,7 @@
         <a class="brand" href="index.html">Kitlane</a>
         <nav class="nav" aria-label="Primary">
           <a href="equipment.html">Equipment</a>
+          <a href="areas.html">Areas</a>
           <a href="refer.html" aria-current="page">Refer a Friend</a>
           <a href="recommend.html">Suggest an Item</a>
           <a href="notify.html">Get Notified</a>
@@ -31,7 +32,7 @@
         <h1>Refer a Friend</h1>
         <p>
           Generate a code, share it, and when they complete a hire you get
-          <strong style="color: #fff">R10 off</strong> your next rental (or credit on file).
+          <strong style="color: #fff">R10 off</strong> your next rental.
         </p>
       </div>
     </div>
@@ -41,19 +42,22 @@
       <input type="hidden" name="_subject" value="Kitlane referral signup" />
       <div class="form-grid">
         <p class="muted">
-          Step 1: generate your code. Step 2: send us your details so we can track credits manually
-          (and later in a spreadsheet).
+          Step 1: generate your code. Step 2: copy it. Step 3: fill in your details and register so
+          we can track your R10 off.
         </p>
 
         <div class="form-actions">
           <button class="btn btn--dark" type="button" id="generate-referral">Generate my code</button>
+          <button class="btn btn--outline" type="button" id="copy-referral" disabled>
+            Copy code
+          </button>
         </div>
 
         <div class="referral-box" id="referral-code-output">
           <p class="muted" style="margin-bottom: 0.35rem">Your referral code</p>
-          <code>—</code>
-          <p class="muted" style="margin-top: 0.5rem">
-            Share this with a friend. They mention it when booking.
+          <code id="referral-code-display">—</code>
+          <p class="muted" style="margin-top: 0.5rem" id="referral-copy-hint">
+            Generate a code, then copy it before you can register.
           </p>
         </div>
 
@@ -83,17 +87,17 @@
         </label>
 
         <div class="form-actions">
-          <button class="btn btn--primary" type="submit">Register my referral</button>
-          <a
-            class="btn btn--whatsapp"
-            data-wa="Hi Kitlane — I've generated a referral code on the website. Please register it for my next R10 off."
-            >WhatsApp instead</a
-          >
+          <button class="btn btn--primary" type="submit" id="register-referral" disabled>
+            Register my referral
+          </button>
+          <button class="btn btn--whatsapp" type="button" id="referral-whatsapp" disabled>
+            WhatsApp instead
+          </button>
         </div>
         <div class="form-status" role="status" aria-live="polite"></div>
         <p class="form-note">
-          Credits are applied manually for now. Keep your code — we’ll match it when your friend
-          books.
+          Email and WhatsApp stay locked until you generate and copy your code, and fill in your
+          name, phone, and email. Keep that code — we’ll match it when your friend books.
         </p>
       </div>
     </form>
@@ -106,6 +110,7 @@
         <div class="footer-links">
           <a href="index.html">Home</a>
           <a href="equipment.html">Equipment</a>
+          <a href="terms.html">Terms</a>
         </div>
       </div>
     </footer>

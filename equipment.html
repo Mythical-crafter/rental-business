@@ -6,7 +6,7 @@
     <title>Bennett Read Pressure Washer Hire — Cullinan &amp; Rayton | Kitlane</title>
     <meta
       name="description"
-      content="Rent a Bennett Read XRT1800 pressure washer in Cullinan and Rayton. Day and weekend rates. Book via WhatsApp or email."
+      content="Rent a Bennett Read XRT1800 pressure washer in Cullinan and Rayton. Day and weekend rates. Book via your area page."
     />
     <link rel="canonical" href="https://rental-business.pages.dev/equipment.html" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -25,14 +25,15 @@
           <a href="equipment.html" aria-current="page">Equipment</a>
           <a href="areas.html">Areas</a>
           <a href="refer.html">Refer a Friend</a>
+          <a href="recommend.html">Suggest an Item</a>
           <a href="notify.html">Get Notified</a>
         </nav>
       </header>
       <div class="inner">
         <h1>Bennett Read Pressure Washer</h1>
         <p>
-          Hire in Cullinan and Rayton for driveways, paving, cars, and garage floors — WhatsApp or
-          email to book.
+          Hire in Cullinan and Rayton for driveways, paving, cars, and garage floors. Choose your
+          area below to book.
         </p>
       </div>
     </div>
@@ -47,14 +48,15 @@
         </div>
         <div class="feature__body">
           <h3>Pricing</h3>
-          <ul class="price-list">
-            <li><span>Half day (up to 4 hours)</span><span>R150</span></li>
-            <li><span>Full day</span><span>R250</span></li>
-            <li><span>Weekend (Fri–Sun)</span><span>R400</span></li>
+          <ul class="price-list" data-price-list="bennett-read-pressure-washer">
+            <li><span>Per hour</span><span>—</span></li>
+            <li><span>Per full day</span><span>—</span></li>
+            <li><span>Per weekend (Sat–Sun)</span><span>—</span></li>
           </ul>
           <p class="muted">
-            Edit these in <code>equipment.html</code> anytime. A small refundable deposit may be
-            required. Fuel/electricity is on you unless we agree otherwise.
+            Prices confirmed when you book. Rental fee + any security deposit must be paid before
+            collection — see <a href="terms.html">Terms</a>. Electricity / water used during the hire
+            is for your account.
           </p>
 
           <h3 style="margin-top: 1.25rem; font-size: 1.35rem">What’s included</h3>
@@ -63,41 +65,16 @@
             clean and drained.
           </p>
 
-          <h3 style="margin-top: 1.25rem; font-size: 1.35rem">Book this item</h3>
+          <h3 style="margin-top: 1.25rem; font-size: 1.35rem">Book by area</h3>
           <div class="contact-bar">
-            <a
-              class="btn btn--whatsapp"
-              data-wa="Hi Kitlane — I'd like to book the Bennett Read Pressure Washer.
-
-Preferred dates:
-Half day / Full day / Weekend:
-Name:
-Phone:
-Area (Cullinan / Rayton):"
-              >WhatsApp me</a
+            <a class="btn btn--primary" href="pressure-washer-rental-cullinan.html"
+              >Rental in Cullinan</a
             >
-            <a
-              class="btn btn--dark"
-              data-email
-              data-email-subject="Kitlane booking — Bennett Read Pressure Washer"
-              data-email-body="Hi Kitlane,
-
-I'd like to book the Bennett Read Pressure Washer.
-
-Preferred dates:
-Duration (half day / full day / weekend):
-Name:
-Phone:
-Area (Cullinan / Rayton):
-
-Thanks"
-              >Email booking</a
-            >
+            <a class="btn btn--dark" href="pressure-washer-rental-rayton.html">Rental in Rayton</a>
           </div>
-          <nav class="related-links" aria-label="Area pages">
-            <a href="pressure-washer-rental-cullinan.html">Rental in Cullinan</a>
-            <a href="pressure-washer-rental-rayton.html">Rental in Rayton</a>
+          <nav class="related-links" aria-label="More links">
             <a href="areas.html">All areas</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
           </nav>
         </div>
       </article>
@@ -107,58 +84,93 @@ Thanks"
       <div class="section__head">
         <h2>Send a booking request</h2>
         <p>
-          Prefer a form? Submit below — your email app opens with a ready-to-send message to us.
+          Submit an inquiry below — your email app opens with the details. Final charge is based on
+          hire and return times (hourly, full day, or weekend).
         </p>
       </div>
 
       <form class="form-card" data-kitlane-form style="margin: 0; box-shadow: none; padding: 0; width: min(100%, 640px)">
         <input type="hidden" name="form_type" value="booking" />
         <input type="hidden" name="equipment" value="Bennett Read Pressure Washer" />
-        <input type="hidden" name="_subject" value="Kitlane booking — Bennett Read Pressure Washer" />
+        <input type="hidden" name="_subject" value="Kitlane hire inquiry — Bennett Read Pressure Washer" />
         <div class="form-grid">
-          <div class="form-grid two">
-            <label>
-              Your name
-              <input name="name" required autocomplete="name" />
-            </label>
-            <label>
-              Phone / WhatsApp
-              <input name="phone" required autocomplete="tel" />
-            </label>
-          </div>
           <label>
-            Email
+            Name*
+            <input name="name" required autocomplete="name" />
+          </label>
+          <label>
+            Phone*
+            <input name="phone" type="tel" required autocomplete="tel" />
+          </label>
+          <label>
+            Email*
             <input type="email" name="email" required autocomplete="email" />
           </label>
+          <input type="hidden" name="hire_datetime" />
+          <input type="hidden" name="return_datetime" />
           <div class="form-grid two">
             <label>
-              Preferred start date
-              <input type="date" name="start_date" required />
+              Hire date*
+              <input type="date" name="hire_date" required />
             </label>
             <label>
-              Hire length
-              <select name="duration" required>
-                <option value="half-day">Half day</option>
-                <option value="full-day" selected>Full day</option>
-                <option value="weekend">Weekend</option>
+              Hire time*
+              <select name="hire_time" required>
+                <option value="" disabled selected>Select time (07:00–17:00)</option>
               </select>
             </label>
           </div>
+          <div class="form-grid two">
+            <label>
+              Return date*
+              <input type="date" name="return_date" required />
+            </label>
+            <label>
+              Return time*
+              <select name="return_time" required>
+                <option value="" disabled selected>Select time (07:00–17:00)</option>
+              </select>
+            </label>
+          </div>
+          <p class="form-note" style="margin-top: 0">
+            Times are only available from <strong>07:00 to 17:00</strong>. Hire can’t be in the
+            past, return must be after hire, and bookings are limited to
+            <strong>3 months</strong> ahead. We’ll still confirm if that slot is free, or when it’s
+            next available.
+          </p>
           <label>
-            Area / notes
-            <textarea name="message" placeholder="Suburb, collection or delivery preference, referral code…"></textarea>
+            Charge*
+            <select name="charge" required>
+              <option value="" disabled selected>Select charge type</option>
+              <option value="per Full day">per Full day</option>
+              <option value="per Weekend (Sat - Sun)">per Weekend (Sat - Sun)</option>
+              <option value="per Hour">per Hour</option>
+            </select>
+          </label>
+          <label>
+            Region*
+            <select name="region" required>
+              <option value="" disabled selected>Select region</option>
+              <option value="Cullinan">Cullinan</option>
+              <option value="Rayton">Rayton</option>
+              <option value="Ask if my area is covered">Ask if my area is covered</option>
+            </select>
+          </label>
+          <label>
+            Notes (optional)
+            <textarea name="message" placeholder="Referral code, delivery request, extra details…"></textarea>
           </label>
           <div class="form-actions">
-            <button class="btn btn--primary" type="submit">Send booking request</button>
-            <a
-              class="btn btn--whatsapp"
-              data-wa="Hi Kitlane — booking the pressure washer (see form details if I emailed too)."
-              >Or WhatsApp</a
-            >
+            <button class="btn btn--primary" type="submit">Submit inquiry</button>
+            <button class="btn btn--whatsapp" type="button" data-booking-whatsapp>
+              WhatsApp inquiry
+            </button>
           </div>
           <div class="form-status" role="status" aria-live="polite"></div>
           <p class="form-note">
-            Or skip the form and use WhatsApp / email above — same inbox either way.
+            By sending an inquiry you agree to our <a href="terms.html">Terms &amp; Conditions</a>.
+            If you choose “Ask if my area is covered”, we’ll reply if we can reach you. Fill the form
+            first — WhatsApp opens with your details prefilled.
           </p>
         </div>
       </form>
@@ -168,17 +180,18 @@ Thanks"
       <div class="inner">
         <div>
           <a class="brand" href="index.html">Kitlane</a>
-          <p style="margin-top: 0.5rem">Local tool hire · WhatsApp &amp; email booking</p>
+          <p style="margin-top: 0.5rem">Equipment hire for Cullinan &amp; Rayton</p>
         </div>
         <div class="footer-links">
           <a href="index.html">Home</a>
-          <a data-wa="Hi Kitlane — quick question about hiring.">WhatsApp</a>
-          <a data-email data-email-subject="Kitlane enquiry">Email</a>
+          <a href="terms.html">Terms</a>
+          <a href="areas.html">Areas</a>
         </div>
       </div>
     </footer>
 
     <script src="js/config.js"></script>
+    <script src="js/prices.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>

@@ -9,7 +9,8 @@ Brand name is a placeholder — change “Kitlane” in the HTML and `js/config.
 | Page | Purpose |
 |------|---------|
 | `index.html` | Hero + featured pressure washer + how booking works |
-| `equipment.html` | Pricing + WhatsApp / email / booking form |
+| `equipment.html` | Pricing + Cullinan / Rayton booking links |
+| `terms.html` | Hire terms, deposits, payment before release |
 | `refer.html` | Generate referral codes + register for R10 off |
 | `recommend.html` | “Suggest an Item” |
 | `notify.html` | “Notify Me” list signup |
@@ -19,7 +20,21 @@ Brand name is a placeholder — change “Kitlane” in the HTML and `js/config.
 - Email: `wjbreytenbach01@gmail.com`
 - WhatsApp: `072 851 1957` → `https://wa.me/27728511957`
 
-Edit prices in `index.html` and `equipment.html` before you go live (current figures are starters).
+### Changing prices
+
+Edit **one file only**: `js/prices.js`
+
+```js
+perHour: 50,      // per hour
+fullDay: 250,     // per full day
+weekend: 400,     // Sat morning – Sun evening
+securityDeposit: 500,
+```
+
+The home, equipment, and area pages read from that file automatically.  
+Also update the deposit example in `terms.html` (section 2) if the deposit changes.
+
+Then commit and push so Cloudflare redeploys.
 
 ---
 
@@ -133,7 +148,9 @@ recommend.html
 notify.html
 css/styles.css
 js/config.js      ← email, WhatsApp
+js/prices.js      ← edit hire rates here (hour / day / weekend)
 js/main.js        ← WhatsApp/email links + form → mailto
+terms.html        ← deposits, payment, damage, cancellations
 Product Images and names/   ← put product photos here (detailed filenames)
 README.md
 ```
@@ -146,7 +163,7 @@ Then tell Cursor the filename when you add a product and we’ll wire it into th
 
 ## Local SEO pages (Cullinan & Rayton)
 
-ChatGPT’s idea is right: each **product × town** gets its own page so Google can match searches like “pressure washer rental Rayton”.
+Each **product × town** page helps Google match searches like “pressure washer rental Rayton” or “hire pressure washer Cullinan” — so customers can find you without only relying on Facebook posts. Keep that explanation in this README; don’t put SEO strategy copy on the public site.
 
 **Live now:**
 

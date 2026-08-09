@@ -201,6 +201,13 @@ p {
   color: inherit;
 }
 
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+  pointer-events: none;
+}
+
 .btn--primary {
   background: var(--accent);
   color: var(--white);
@@ -463,6 +470,17 @@ p {
   font-size: clamp(1.5rem, 3vw, 2rem);
 }
 
+.terms-copy ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.terms-copy li {
+  color: var(--slate);
+}
+
 .related-links {
   display: flex;
   flex-wrap: wrap;
@@ -512,6 +530,10 @@ label {
   gap: 0.4rem;
   font-size: 0.92rem;
   font-weight: 600;
+}
+
+label .label-line {
+  display: inline;
 }
 
 input,

@@ -1,0 +1,103 @@
+Kitlane — South Africa legal / terms notes (for later)
+=====================================================
+Saved: 9 August 2026
+
+NOT legal advice. Have a South African lawyer review before relying on this
+for real paid bookings. These are ideas to add to terms.html (and maybe a
+separate privacy page) when ready.
+
+
+Already partly covered on the website
+-------------------------------------
+- Consumer Protection Act (CPA) style ideas: fair deposits, reasonable
+  cancellation, clear pricing, no "keep deposit for any reason"
+- Payment before release
+- Damage / theft / late returns
+- Inspection and photos
+
+
+Strongly worth adding later
+---------------------------
+
+1. POPIA (personal information)
+   - What you collect: name, phone, email, ID
+   - Why: booking, security, notify list
+   - You won’t sell it
+   - How long you keep it
+   - How someone can ask to correct or delete their details
+   - Especially important for notify list + ID at handover
+   - Optional later: a separate Privacy Policy page
+
+2. Supplier identity (CPA)
+   - Trading name (Kitlane)
+   - Contact details (email / WhatsApp)
+   - Area of operation (Cullinan & Rayton)
+
+3. Clear pricing / no hidden fees
+   - Hire fee, deposit, and any delivery fee confirmed in writing
+     (WhatsApp/email) before payment
+   - No surprise charges after handover unless agreed (damage, late return)
+
+4. Cooling-off / distance sales (where CPA applies)
+   - If someone books only online/WhatsApp without seeing the equipment,
+     CPA can give limited cooling-off rights in some cases
+   - Short clause on when cancellation/refunds apply
+
+5. Liability / injury (word carefully)
+   - Customer must use equipment safely and as intended
+   - Not liable for misuse
+   - Avoid extreme "never liable for anything" wording — CPA can strike
+     down unfair exclusions
+   - Safer: limit liability as allowed; exclude misuse / customer negligence
+
+6. Who may hire (age / capacity)
+   - Must be 18+
+   - Person collecting is responsible for the hire
+
+7. ID & proof of address
+   - May refuse release if ID doesn’t match the booker
+   - Keep copy/photo only for hire/security (ties to POPIA)
+
+8. Non-return / theft process
+   - Deposit withheld
+   - Charges for replacement
+   - May report to police / pursue civil recovery (e.g. Small Claims Court)
+
+9. Dispute / complaints
+   - Complain to Kitlane first (WhatsApp/email)
+   - Consumers may also approach the Consumer Commission / relevant ombud
+
+10. Governing law
+    - South African law
+    - SA courts (optionally name Gauteng)
+
+11. Changes to terms
+    - Terms that apply are those on the site at booking confirmation time
+
+12. Safety / prohibited use
+    - Not for sub-hire / commercial re-rent without permission
+    - Follow manufacturer instructions
+    - Helps for pressure washer risk
+
+
+Optional when the business grows
+--------------------------------
+- Separate Privacy Policy page
+- One-page handover checklist (signed or WhatsApp-confirmed at collection)
+- If taking cards online later: payment provider + refund timelines
+
+
+Priority order for Kitlane now
+------------------------------
+1. POPIA / privacy
+2. Supplier details
+3. Age + ID rules
+4. Fair liability + misuse
+5. Non-return / theft
+6. Complaints process
+
+
+When ready
+----------
+Ask Cursor to draft these into terms.html in plain English matching the
+current site style, still with a "not legal advice" note.
