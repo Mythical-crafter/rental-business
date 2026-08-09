@@ -134,8 +134,15 @@ notify.html
 css/styles.css
 js/config.js      ← email, WhatsApp
 js/main.js        ← WhatsApp/email links + form → mailto
+Product Images and names/   ← put product photos here (detailed filenames)
 README.md
 ```
+
+### Product images
+
+Drop photos in `Product Images and names/` with clear names, e.g.  
+`Bennet Read XRT1800 High-Pressure Washer.jpg`  
+Then tell Cursor the filename when you add a product and we’ll wire it into the page.
 
 ## Facebook → website flow
 
