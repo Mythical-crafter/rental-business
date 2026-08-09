@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Get Notified — Kitlane</title>
+    <meta
+      name="description"
+      content="Want to know when Kitlane adds new rental equipment? Join the notify list by email or WhatsApp."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anybody:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="page-hero">
+      <header class="site-header">
+        <a class="brand" href="index.html">Kitlane</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="equipment.html">Equipment</a>
+          <a href="refer.html">Refer a Friend</a>
+          <a href="recommend.html">Suggest an Item</a>
+          <a href="notify.html" aria-current="page">Get Notified</a>
+        </nav>
+      </header>
+      <div class="inner">
+        <h1>Get Notified</h1>
+        <p>Want to know when we add something new? Leave your WhatsApp or email and we’ll ping you.</p>
+      </div>
+    </div>
+
+    <form class="form-card" data-kitlane-form>
+      <input type="hidden" name="form_type" value="notify" />
+      <input type="hidden" name="_subject" value="Kitlane notify-me signup" />
+      <div class="form-grid">
+        <label>
+          Name
+          <input name="name" required autocomplete="name" />
+        </label>
+        <label>
+          WhatsApp / email
+          <input
+            name="contact"
+            required
+            placeholder="072… or you@email.com"
+            autocomplete="email"
+          />
+        </label>
+        <label>
+          Prefer
+          <select name="channel">
+            <option value="whatsapp">WhatsApp</option>
+            <option value="email">Email</option>
+            <option value="both">Both</option>
+          </select>
+        </label>
+        <label>
+          Interested in
+          <input
+            name="interest"
+            placeholder="Pressure washing, drills, party gear — optional"
+          />
+        </label>
+        <div class="form-actions">
+          <button class="btn btn--primary" type="submit">Notify Me</button>
+        </div>
+        <div class="form-status" role="status" aria-live="polite"></div>
+        <p class="form-note">
+          Signups land in your Formspree inbox (or email app fallback). Later you can paste them
+          into a Google Sheet and message people when you add kit — see the README.
+        </p>
+      </div>
+    </form>
+
+    <footer class="site-footer">
+      <div class="inner">
+        <div>
+          <a class="brand" href="index.html">Kitlane</a>
+        </div>
+        <div class="footer-links">
+          <a href="recommend.html">Suggest an Item</a>
+          <a href="equipment.html">Equipment</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

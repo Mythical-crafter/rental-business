@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Refer a Friend — Kitlane</title>
+    <meta
+      name="description"
+      content="Refer a friend to Kitlane and get R10 off your next rental."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anybody:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="page-hero">
+      <header class="site-header">
+        <a class="brand" href="index.html">Kitlane</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="equipment.html">Equipment</a>
+          <a href="refer.html" aria-current="page">Refer a Friend</a>
+          <a href="recommend.html">Suggest an Item</a>
+          <a href="notify.html">Get Notified</a>
+        </nav>
+      </header>
+      <div class="inner">
+        <h1>Refer a Friend</h1>
+        <p>
+          Generate a code, share it, and when they complete a hire you get
+          <strong style="color: #fff">R10 off</strong> your next rental (or credit on file).
+        </p>
+      </div>
+    </div>
+
+    <form class="form-card" data-kitlane-form>
+      <input type="hidden" name="form_type" value="referral" />
+      <input type="hidden" name="_subject" value="Kitlane referral signup" />
+      <div class="form-grid">
+        <p class="muted">
+          Step 1: generate your code. Step 2: send us your details so we can track credits manually
+          (and later in a spreadsheet).
+        </p>
+
+        <div class="form-actions">
+          <button class="btn btn--dark" type="button" id="generate-referral">Generate my code</button>
+        </div>
+
+        <div class="referral-box" id="referral-code-output">
+          <p class="muted" style="margin-bottom: 0.35rem">Your referral code</p>
+          <code>—</code>
+          <p class="muted" style="margin-top: 0.5rem">
+            Share this with a friend. They mention it when booking.
+          </p>
+        </div>
+
+        <input type="hidden" name="referral_code" id="referral-code-field" />
+
+        <div class="form-grid two">
+          <label>
+            Your name
+            <input name="name" required autocomplete="name" />
+          </label>
+          <label>
+            Your phone / WhatsApp
+            <input name="phone" required autocomplete="tel" />
+          </label>
+        </div>
+        <label>
+          Your email
+          <input type="email" name="email" required autocomplete="email" />
+        </label>
+        <label>
+          Friend’s name (optional)
+          <input name="friend_name" autocomplete="off" />
+        </label>
+        <label>
+          Notes
+          <textarea name="message" placeholder="How you’ll share the code, or anything else…"></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button class="btn btn--primary" type="submit">Register my referral</button>
+          <a
+            class="btn btn--whatsapp"
+            data-wa="Hi Kitlane — I've generated a referral code on the website. Please register it for my next R10 off."
+            >WhatsApp instead</a
+          >
+        </div>
+        <div class="form-status" role="status" aria-live="polite"></div>
+        <p class="form-note">
+          Credits are applied manually for now. Keep your code — we’ll match it when your friend
+          books.
+        </p>
+      </div>
+    </form>
+
+    <footer class="site-footer">
+      <div class="inner">
+        <div>
+          <a class="brand" href="index.html">Kitlane</a>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="equipment.html">Equipment</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

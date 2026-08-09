@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Suggest an Item — Kitlane</title>
+    <meta
+      name="description"
+      content="Can't find what you need? Recommend equipment Kitlane should add to the rental list."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anybody:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="page-hero">
+      <header class="site-header">
+        <a class="brand" href="index.html">Kitlane</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="equipment.html">Equipment</a>
+          <a href="refer.html">Refer a Friend</a>
+          <a href="recommend.html" aria-current="page">Suggest an Item</a>
+          <a href="notify.html">Get Notified</a>
+        </nav>
+      </header>
+      <div class="inner">
+        <h1>Suggest an Item</h1>
+        <p>Can’t find what you need? Tell us what equipment you’d like us to add.</p>
+      </div>
+    </div>
+
+    <form class="form-card" data-kitlane-form>
+      <input type="hidden" name="form_type" value="recommend" />
+      <input type="hidden" name="_subject" value="Kitlane item recommendation" />
+      <div class="form-grid">
+        <div class="form-grid two">
+          <label>
+            Your name
+            <input name="name" required autocomplete="name" />
+          </label>
+          <label>
+            Contact (email or WhatsApp)
+            <input name="contact" required />
+          </label>
+        </div>
+        <label>
+          What should we stock?
+          <input
+            name="item"
+            required
+            placeholder="e.g. cordless drill, gazebo, carpet cleaner…"
+          />
+        </label>
+        <label>
+          Why / when would you rent it?
+          <textarea
+            name="message"
+            placeholder="Party setup, garage project, how often you’d hire it…"
+          ></textarea>
+        </label>
+        <div class="form-actions">
+          <button class="btn btn--primary" type="submit">Suggest an Item</button>
+          <a
+            class="btn btn--whatsapp"
+            data-wa="Hi Kitlane — please add this to your rental list:
+
+Item:
+Why I'd rent it:"
+            >WhatsApp suggestion</a
+          >
+        </div>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </div>
+    </form>
+
+    <footer class="site-footer">
+      <div class="inner">
+        <div>
+          <a class="brand" href="index.html">Kitlane</a>
+        </div>
+        <div class="footer-links">
+          <a href="notify.html">Get Notified</a>
+          <a href="equipment.html">Equipment</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
