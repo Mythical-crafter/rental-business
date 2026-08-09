@@ -1,6 +1,6 @@
 # Kitlane — local tool hire website
 
-Static rental site for **Cloudflare Pages** (free tier). People check pricing, then book by **WhatsApp** or **email**. Forms can also email you via **Formspree** (free).
+Static rental site for **Cloudflare Pages** (free tier). People check pricing, then book by **WhatsApp** or **email**. Forms open the visitor’s email app with a filled message to you — no third-party form service.
 
 Brand name is a placeholder — change “Kitlane” in the HTML and `js/config.js` anytime.
 
@@ -29,11 +29,11 @@ Edit prices in `index.html` and `equipment.html` before you go live (current fig
 |------|--------|-----|
 | Hosting | **Cloudflare Pages** | Free, fast, GitHub auto-deploy |
 | Booking | **WhatsApp + email** (manual) | Works with zero backend |
-| Forms → your inbox | **Formspree** free | 50 submissions/month; official CF Pages tutorial |
-| Notify / referrals list | Formspree inbox → copy into **Google Sheets** | Free; automate later |
+| Forms | **mailto** (opens email app) | No accounts or monthly limits |
+| Notify / referrals list | Emails you get → copy into **Google Sheets** | Free; automate later |
 | Auto booking calendar | Skip for now | Needs paid APIs or custom Workers later |
 
-Cloudflare Pages **can** run [Pages Functions](https://developers.cloudflare.com/pages/functions/) (Workers) later for automation. For a free MVP, Formspree + WhatsApp is simpler and enough.
+Cloudflare Pages **can** run [Pages Functions](https://developers.cloudflare.com/pages/functions/) (Workers) later for automation. For a free MVP, WhatsApp + email is enough.
 
 **Skip Airtable for now** unless you already use it — Google Sheets is free and fine while volume is low.
 
@@ -82,23 +82,15 @@ git push -u origin main
 
 Optional: add a custom domain under the Pages project **Custom domains** tab.
 
+Your live repo: https://github.com/Mythical-crafter/rental-business
+
 ---
 
-## 3. Turn on Formspree (forms → your Gmail)
+## 3. How forms work
 
-1. Sign up at [formspree.io](https://formspree.io) with `wjbreytenbach01@gmail.com`.
-2. Create a form → copy the endpoint, e.g. `https://formspree.io/f/xxxxxx`.
-3. Paste it into `js/config.js`:
+Submitting a form opens the visitor’s email app addressed to `wjbreytenbach01@gmail.com`, with subject and body filled from the form fields. They hit send.
 
-```js
-formspreeEndpoint: "https://formspree.io/f/xxxxxx",
-```
-
-4. Commit and push — Cloudflare will redeploy.
-
-Until that field is set, forms **fall back to opening your email app** with a filled subject/body (still usable).
-
-Free plan: about **50 submissions/month**. WhatsApp booking does not count against that.
+WhatsApp buttons work the same way with a prefilled chat — often easier on phones.
 
 ---
 
@@ -106,10 +98,10 @@ Free plan: about **50 submissions/month**. WhatsApp booking does not count again
 
 ### Notify Me
 
-1. People submit on `notify.html`.
-2. You get an email via Formspree.
+1. People submit on `notify.html` (email app opens with their details).
+2. You receive / copy that email.
 3. Paste name + contact into a Google Sheet tab `Notify`.
-4. When you add new equipment, message that list from WhatsApp/email yourself (or later use a mail-merge tool).
+4. When you add new equipment, message that list from WhatsApp/email yourself.
 
 ### Referrals
 
@@ -124,7 +116,7 @@ Fully automatic credits need a database + login — not worth it until you’re 
 
 ## 5. Optional later upgrades (still mostly free)
 
-- **Google Apps Script** web app that receives form POSTs and appends rows to Sheets (no Formspree limit).
+- **Google Apps Script** web app that receives form POSTs and appends rows to Sheets.
 - **Cloudflare Pages Function** that validates a booking and writes to KV / Sheets.
 - **Resend** or similar free email API from a Pages Function.
 - More equipment pages copied from `equipment.html`.
@@ -140,8 +132,8 @@ refer.html
 recommend.html
 notify.html
 css/styles.css
-js/config.js      ← email, WhatsApp, Formspree endpoint
-js/main.js        ← WhatsApp/email links + form submit
+js/config.js      ← email, WhatsApp
+js/main.js        ← WhatsApp/email links + form → mailto
 README.md
 ```
 

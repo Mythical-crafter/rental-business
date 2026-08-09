@@ -57,47 +57,24 @@
     });
   }
 
-  async function submitForm(form) {
+  function submitForm(form) {
     const status = form.querySelector(".form-status");
-    const endpoint = cfg.formspreeEndpoint;
     const data = new FormData(form);
+    const type = data.get("form_type") || "enquiry";
+    const subject =
+      data.get("_subject") || `Kitlane ${type} — ${data.get("name") || "website"}`;
+    const lines = [];
+    data.forEach((value, key) => {
+      if (key === "_subject") return;
+      lines.push(`${key}: ${value}`);
+    });
 
-    if (!endpoint) {
-      const type = data.get("form_type") || "enquiry";
-      const subject = `Kitlane ${type} — ${data.get("name") || "website"}`;
-      const lines = [];
-      data.forEach((value, key) => {
-        lines.push(`${key}: ${value}`);
-      });
-      window.location.href = mailLink(subject, lines.join("\n"));
-      if (status) {
-        status.textContent =
-          "Opening your email app… If nothing opens, email us directly or use WhatsApp.";
-        status.className = "form-status is-visible ok";
-      }
-      return;
-    }
+    window.location.href = mailLink(String(subject), lines.join("\n"));
 
-    try {
-      const res = await fetch(endpoint, {
-        method: "POST",
-        body: data,
-        headers: { Accept: "application/json" },
-      });
-
-      if (!res.ok) throw new Error("Form submit failed");
-
-      form.reset();
-      if (status) {
-        status.textContent = "Thanks — we got your message and will reply soon.";
-        status.className = "form-status is-visible ok";
-      }
-    } catch (err) {
-      if (status) {
-        status.textContent =
-          "Could not send the form. Please try WhatsApp or email instead.";
-        status.className = "form-status is-visible err";
-      }
+    if (status) {
+      status.textContent =
+        "Opening your email app… If nothing opens, use WhatsApp or email us directly.";
+      status.className = "form-status is-visible ok";
     }
   }
 
